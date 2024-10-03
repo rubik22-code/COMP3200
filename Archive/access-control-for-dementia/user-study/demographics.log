@@ -1,0 +1,147 @@
+Attention Check Passed: 243 out of 247 participants
+Attention Check Failed: 4 participants
+Failed participants: 
+['663e1aba0afad079dae41953' '663127d07fb81f5532bcfdad'
+ '5ddda380794e10d16cce5346' '642edde09e616b33709868d0']
+Restriction - Age(Q52) - Passed: 240 out of 243 participants
+Failed participants: 
+['67c70359e90b319ef30f34dd' '67ddd7f90b21167cb2101893'
+ '67e068f6b3e892e49c95c9b8']
+     Duration  ...  PID
+2         507  ...    1
+3         365  ...    2
+4         958  ...    3
+5         231  ...    4
+6         339  ...    5
+..        ...  ...  ...
+246      1055  ...  245
+247      1158  ...  246
+248      1491  ...  247
+249      1937  ...  248
+250       691  ...  249
+
+[240 rows x 38 columns]
+Index(['Duration', '2_Q75', '2_Q1', '2_Q1_12_TEXT', '2_Q4', '2_Q74', '2_Q5',
+       '2_Q101', '2_Q6', '2_Q100', '3_Q75', '3_Q1', '3_Q1_12_TEXT', '3_Q4',
+       '3_Q74', '3_Q5', '3_Q101', '3_Q6', '3_Q100', '5_Q75', '5_Q1',
+       '5_Q1_12_TEXT', '5_Q4', '5_Q74', '5_Q5', '5_Q101', '5_Q6', '5_Q100',
+       'Q51', 'Q52', 'Q99', 'Q116', 'Q55', 'Q94', 'Q95', 'Q95_8_TEXT',
+       'data-type', 'PID'],
+      dtype='object')
+Average time spent: 574.3166666666667
+Average time spent: 574.3166666666667
+Median time spent: 523.5
+Gender
+Woman                124
+Man                  114
+Prefer not to say      2
+Name: count, dtype: int64
+
+Age
+55-64                122
+45-54                 70
+65-74                 37
+75-84                  9
+Prefer not to say      2
+Name: count, dtype: int64
+
+Education
+Bachelor's degree (e.g. BA, BSc)                                            67
+GCSEs or equivalent (e.g. O Levels, National 4/5 in Scotland)               46
+A Levels or equivalent (e.g. Scottish Highers, BTEC Level 3)                30
+Apprenticeship or vocational qualification (e.g. NVQ, BTEC Level 2 or 3)    29
+Master's degree (e.g. MA, MSc, MPhil)                                       27
+Foundation degree / HNC / HND (Higher National Certificate or Diploma)      19
+Professional qualification (e.g. PGCE, medical, legal, chartered status)    10
+Doctorate (e.g. PhD, DPhil)                                                  5
+No formal qualifications                                                     4
+Prefer not to say                                                            3
+Name: count, dtype: int64
+
+Household
+1-2                  149
+3-4                   43
+0 (live alone)        42
+Prefer not to say      4
+5+                     2
+Name: count, dtype: int64
+
+Dementia caring experience
+No                   148
+Yes                   86
+I am not sure          4
+Prefer not to say      2
+Name: count, dtype: int64
+
+Elderly care experience
+Yes                  156
+No                    81
+I am not sure          2
+Prefer not to say      1
+Name: count, dtype: int64
+
+Caring challenges
+Medications/doctor appointments,Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Mental support for the older adult    26
+Medications/doctor appointments,Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Communication barriers                22
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Mental support for the older adult,Communication barriers             21
+Medications/doctor appointments,Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Financial concerns                    15
+Medications/doctor appointments,Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Stress among the caregivers           13
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Financial concerns,Communication barriers                             12
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Mental support for the older adult,Stress among the caregivers        10
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Mental support for the older adult,Financial concerns                  9
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Stress among the caregivers,Communication barriers                     9
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene)                                                                        7
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Stress among the caregivers,Financial concerns                         7
+Medications/doctor appointments,Mental support for the older adult,Stress among the caregivers                                                         7
+Prefer not to say                                                                                                                                      6
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Mental support for the older adult                                     6
+Medications/doctor appointments                                                                                                                        5
+Medications/doctor appointments,Mental support for the older adult,Communication barriers                                                              5
+Medications/doctor appointments,Mental support for the older adult,Financial concerns                                                                  4
+Medications/doctor appointments,Physical support for the older adult (e.g., eating, drinking, walking, hygiene)                                        4
+Mental support for the older adult,Stress among the caregivers,Financial concerns                                                                      4
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Financial concerns                                                     4
+Medications/doctor appointments,Financial concerns,Communication barriers                                                                              3
+Mental support for the older adult                                                                                                                     3
+Medications/doctor appointments,Communication barriers                                                                                                 3
+Mental support for the older adult,Financial concerns,Communication barriers                                                                           3
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Communication barriers                                                 3
+Mental support for the older adult,Stress among the caregivers,Communication barriers                                                                  2
+Mental support for the older adult,Communication barriers,Information about dementia                                                                   2
+Stress among the caregivers,Financial concerns,Communication barriers                                                                                  2
+Medications/doctor appointments,Financial concerns,Information about dementia                                                                          2
+Medications/doctor appointments,Stress among the caregivers,Information about dementia                                                                 1
+Mental support for the older adult,Communication barriers                                                                                              1
+Medications/doctor appointments,Financial concerns,Others                                                                                              1
+Others                                                                                                                                                 1
+Financial concerns                                                                                                                                     1
+Medications/doctor appointments,Financial concerns                                                                                                     1
+Mental support for the older adult,Financial concerns,Information about dementia                                                                       1
+Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Stress among the caregivers                                            1
+Medications/doctor appointments,Physical support for the older adult (e.g., eating, drinking, walking, hygiene),Information about dementia             1
+Stress among the caregivers,Communication barriers                                                                                                     1
+Mental support for the older adult,Stress among the caregivers                                                                                         1
+Medications/doctor appointments,Stress among the caregivers,Communication barriers                                                                     1
+Information about dementia                                                                                                                             1
+Mental support for the older adult,Stress among the caregivers,Information about dementia                                                              1
+Mental support for the older adult,Communication barriers,Others                                                                                       1
+Medications/doctor appointments,Stress among the caregivers,Financial concerns                                                                         1
+Mental support for the older adult,Others                                                                                                              1
+Name: count, dtype: int64
+
+Caring challenges (Text)
+additional support / respite                                                                  1
+The conflict between their desire for independence and their need for care and to be safe.    1
+seeing them slowly lose sense of self                                                         1
+break for others                                                                              1
+Name: count, dtype: int64
+
+Data Types
+video data (security cameras feeds from shared areas, e.g., living room, front door)               40
+routine data (e.g., sleep patterns, meal timings)                                                  40
+communication log data (e.g., phone calls logs, messages, social media - only logs, no content)    40
+health data (e.g., heart rate, breathing rate, medication reminders)                               40
+home occupancy data (e.g., smart lock logs, motion sensor activity)                                40
+location data (e.g., GPS location)                                                                 40
+Name: count, dtype: int64
+
